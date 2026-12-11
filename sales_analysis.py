@@ -1,0 +1,12 @@
+import pandas as pd
+sales=pd.read_csv(r'C:\Users\Mentors\Documents\2026\november2026\session 13\sample_sales_report.csv')
+sales.head()
+print(sales.head())
+print(sales.columns)
+print(sales.info())
+print(sales.describe())
+print(sales.size) 
+print (sales.tail())
+print(sales.insull())
+print(sales.notnull())
+print(sales.sort_values())
